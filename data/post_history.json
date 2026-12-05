@@ -1,10 +1,6 @@
 {
   "discord": [
     {
-      "message": "@everyone ¿Al fin vamos a poder levantar paredes hoy con los boys o nos vuelven a foguear apenas armamos el 2x1? Pásense por el chat a tirar alguna idea para ver si conseguimos dejar la base en pie. https://twitch.tv/CalaveraGamingTV 💀⛏️",
-      "posted_at": "2026-11-27T21:18:36.899085+00:00"
-    },
-    {
       "message": "@everyone Arrancó este Rust Monday metiéndole al early con la p2, y después me voy a dar una vuelta para ver qué se armó en la ranchada. Pasense a tirar alguna idea por el chat para ver cómo seguimos. https://twitch.tv/CalaveraGamingTV 💀⛏️",
       "posted_at": "2026-11-30T20:57:34.944920+00:00"
     },
@@ -15,13 +11,13 @@
     {
       "message": "@everyone ¿Locura total o suicidio táctico salir solo contra cinco chabones en el Día 2? Pásense a hacerle el aguante al chat y díganme si este raid de delirantes sale bien o si terminamos en pelotas en la playa. 💣 https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-04T21:13:40.523080+00:00"
+    },
+    {
+      "message": "@everyone Ya nos robamos los buenos clones y los clanes están con la sangre en el ojo para el Día 3 de este SOLO vs CLANES. Pásense por el chat a tirar alguna idea para ver cómo aguantamos la rosca hoy. https://twitch.tv/CalaveraGamingTV 💀⛏️",
+      "posted_at": "2026-12-05T20:53:17.984272+00:00"
     }
   ],
   "x": [
-    {
-      "message": "Segundo día de wipe con los boys y la gran incógnita es si vamos a poder levantar base o nos vuelven a limpar la playa antes de armar el primer 2x2. 🛠️ #Rust https://twitch.tv/CalaveraGamingTV",
-      "posted_at": "2026-11-27T21:18:38.958796+00:00"
-    },
     {
       "message": "Metiéndole al early con la p2 bien arriba para ir a cruzarse con la ranchada a ver qué onda. 🛠️ #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-11-30T20:57:37.018090+00:00"
@@ -33,6 +29,10 @@
     {
       "message": "Día 2 y la audacia o la locura de ir solos a tocarle la puerta a una base de 5. Si sale bien nos armamos hasta los dientes, si sale mal a farmear de cero. 💥 #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-04T21:13:46.875670+00:00"
+    },
+    {
+      "message": "Ya nos afanamos los mejores clones en el día 3 de solo contra clanes y la joda sigue más picante que nunca en el server. 🛠️ #Rust https://twitch.tv/CalaveraGamingTV",
+      "posted_at": "2026-12-05T20:53:20.132166+00:00"
     }
   ]
 }
