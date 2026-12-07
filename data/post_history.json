@@ -1,10 +1,6 @@
 {
   "discord": [
     {
-      "message": "@everyone Arrancó este Rust Monday metiéndole al early con la p2, y después me voy a dar una vuelta para ver qué se armó en la ranchada. Pasense a tirar alguna idea por el chat para ver cómo seguimos. https://twitch.tv/CalaveraGamingTV 💀⛏️",
-      "posted_at": "2026-11-30T20:57:34.944920+00:00"
-    },
-    {
       "message": "@everyone ¿Qué onda con salir a buscar quilombo contra los clanes estando solo? Pásense por el chat a tirar alguna idea para ver si rinde o si terminamos en la playa en dos minutos. https://twitch.tv/CalaveraGamingTV 💀⛏️",
       "posted_at": "2026-12-03T21:01:02.256583+00:00"
     },
@@ -19,13 +15,13 @@
     {
       "message": "@everyone Me tuve que mudar de server porque ya venía muy regalado el asunto y hoy arrancamos de cero el Día 1 de solo contra clanes. Pásense a tirar alguna idea por el chat para ver cómo encaramos la base esta vez. https://twitch.tv/CalaveraGamingTV 💀⛏️",
       "posted_at": "2026-12-06T18:28:07.411371+00:00"
+    },
+    {
+      "message": "@everyone Sobrevivimos a dos días de raids y la base sigue firme, pero los clanes del server ya están armando la venganza para este Día 3 de solo contra todos. Pasense a tirar alguna idea por el chat para ver cómo defendemos los cofres o si nos mudamos a la playa de nuevo. https://twitch.tv/CalaveraGamingTV 💀⛏️",
+      "posted_at": "2026-12-07T21:55:35.399476+00:00"
     }
   ],
   "x": [
-    {
-      "message": "Metiéndole al early con la p2 bien arriba para ir a cruzarse con la ranchada a ver qué onda. 🛠️ #Rust https://twitch.tv/CalaveraGamingTV",
-      "posted_at": "2026-11-30T20:57:37.018090+00:00"
-    },
     {
       "message": "Entrar solo contra una ally de clanes es básicamente farmearse el dolor de cabeza, pero alguien tiene que arriesgar el loot caro hoy. Se pudre todo. 💀 #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-03T21:01:05.914452+00:00"
@@ -41,6 +37,10 @@
     {
       "message": "Me mudé de server en pleno día 1 porque venía regalado y ya arranqué en modo solo contra clanes a ver qué pasa. 🔄 #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-06T18:28:09.670018+00:00"
+    },
+    {
+      "message": "Día 3 aguantando la base en modo solo contra clanes y todavía no nos pudieron raidear. La presión es total. 🛡️ #Rust https://twitch.tv/CalaveraGamingTV",
+      "posted_at": "2026-12-07T21:55:38.020588+00:00"
     }
   ]
 }
