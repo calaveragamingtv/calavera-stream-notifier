@@ -1,10 +1,6 @@
 {
   "discord": [
     {
-      "message": "@everyone ¿Qué onda con salir a buscar quilombo contra los clanes estando solo? Pásense por el chat a tirar alguna idea para ver si rinde o si terminamos en la playa en dos minutos. https://twitch.tv/CalaveraGamingTV 💀⛏️",
-      "posted_at": "2026-12-03T21:01:02.256583+00:00"
-    },
-    {
       "message": "@everyone ¿Locura total o suicidio táctico salir solo contra cinco chabones en el Día 2? Pásense a hacerle el aguante al chat y díganme si este raid de delirantes sale bien o si terminamos en pelotas en la playa. 💣 https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-04T21:13:40.523080+00:00"
     },
@@ -27,13 +23,13 @@
     {
       "message": "@everyone ¿Ya estamos para meter cohetes y arruinarle la noche a los clanes o nos armamos hasta los dientes por si nos caen en la base? Pásense por el chat a tirar sus tácticas para este Día 5 a ver qué hacemos con la T3 y la AK. https://twitch.tv/CalaveraGamingTV 💀⛏️",
       "posted_at": "2026-12-09T21:32:22.487457+00:00"
+    },
+    {
+      "message": "@everyone Aguantamos limpios, nos sacamos a los vecinos de encima y ahora arranca el Día 7 del solo vs clanes con el mapa libre para devolver los portazos. Pásense por el chat a tirar ideas de a quién le caemos a robar primero. https://twitch.tv/CalaveraGamingTV 💀⛏️",
+      "posted_at": "2026-12-11T21:02:54.532202+00:00"
     }
   ],
   "x": [
-    {
-      "message": "Entrar solo contra una ally de clanes es básicamente farmearse el dolor de cabeza, pero alguien tiene que arriesgar el loot caro hoy. Se pudre todo. 💀 #Rust https://twitch.tv/CalaveraGamingTV",
-      "posted_at": "2026-12-03T21:01:05.914452+00:00"
-    },
     {
       "message": "Día 2 y la audacia o la locura de ir solos a tocarle la puerta a una base de 5. Si sale bien nos armamos hasta los dientes, si sale mal a farmear de cero. 💥 #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-04T21:13:46.875670+00:00"
@@ -57,6 +53,10 @@
     {
       "message": "Día 5 y ya tenemos T3, rockets y AK en la mano jugando en modo solo. Ahora la gran duda es si gastamos todo en un raid esta noche o nos guardamos para defender. 🚀 #Rust https://twitch.tv/CalaveraGamingTV",
       "posted_at": "2026-12-09T21:32:25.003371+00:00"
+    },
+    {
+      "message": "Día 7 y limpiamos la zona de vecinos molestos sin que nos toquen la base. Ahora toca gastar pólvora y salir a devolver gentilezas. 🧨 #Rust https://twitch.tv/CalaveraGamingTV",
+      "posted_at": "2026-12-11T21:02:59.300250+00:00"
     }
   ]
 }
