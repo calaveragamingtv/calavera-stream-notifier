@@ -3,6 +3,6 @@
     "publishing": {
         "discord": true,
         "x": true,
-        "instagram": true
+        "instagram": false
     }
 }
