@@ -21,7 +21,6 @@ TWITCH_CHANNEL_NAME = "CalaveraGamingTV"
 KICK_CHANNEL_SLUG = "CalaveraGamingTV"
 
 STATE_FILE = "stream_state.json"
-COOLDOWN_HOURS = 14
 
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 POST_HISTORY_FILE = "data/post_history.json"
@@ -66,7 +65,19 @@ def load_notifier_config():
                 f"Invalid notifier config: publishing.{channel} must be true or false."
             )
 
-    return publishing
+    cooldown_hours = config.get("notification_cooldown_hours")
+
+    if (
+        isinstance(cooldown_hours, bool)
+        or not isinstance(cooldown_hours, (int, float))
+        or cooldown_hours <= 0
+    ):
+        raise ValueError(
+            "Invalid notifier config: notification_cooldown_hours "
+            "must be a positive number."
+        )
+
+    return publishing, cooldown_hours
 
 
 def get_twitch_token():
@@ -249,7 +260,7 @@ def save_last_message(state, message):
     state["last_messages"] = messages[-5:]
 
 
-def should_process(state):
+def should_process(state, cooldown_hours):
     last_event = state.get("last_event", {})
     last_processed = last_event.get("processed_at")
 
@@ -264,8 +275,8 @@ def should_process(state):
 
     print(f"Time since last processing: {elapsed}")
 
-    if elapsed < timedelta(hours=COOLDOWN_HOURS):
-        print(f"⏳ {COOLDOWN_HOURS}-hour cooldown active.")
+    if elapsed < timedelta(hours=cooldown_hours):
+        print(f"⏳ {cooldown_hours:g}-hour cooldown active.")
         return False
 
     return True
@@ -563,7 +574,7 @@ def main():
             )
 
     try:
-        publishing = load_notifier_config()
+        publishing, cooldown_hours = load_notifier_config()
 
     except Exception as e:
         execution["status"] = "FAILED"
@@ -579,6 +590,7 @@ def main():
     print(f"   Discord:   {'ENABLED' if publishing['discord'] else 'DISABLED'}")
     print(f"   X:         {'ENABLED' if publishing['x'] else 'DISABLED'}")
     print(f"   Instagram: {'ENABLED' if publishing['instagram'] else 'DISABLED'}")
+    print(f"   Cooldown:  {cooldown_hours:g} hours")
 
     print(f"📡 Checking Twitch channel: {TWITCH_CHANNEL_NAME}")
 
@@ -774,15 +786,15 @@ def main():
     # COOLDOWN
     # --------------------------------------------------
 
-    if not should_process(state):
+    if not should_process(state, cooldown_hours):
         execution["status"] = "SUCCESS"
-        execution["reason"] = f"{COOLDOWN_HOURS}-hour cooldown active"
+        execution["reason"] = f"{cooldown_hours:g}-hour cooldown active"
 
         for name in publications:
             publications[name] = {
                 "status": "SKIPPED",
                 "message": None,
-                "detail": f"Cooldown of {COOLDOWN_HOURS} hours is active"
+                "detail": f"Cooldown of {cooldown_hours:g} hours is active"
             }
 
         finish()
