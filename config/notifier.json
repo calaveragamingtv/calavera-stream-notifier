@@ -1,8 +1,8 @@
-
 {
     "publishing": {
         "discord": true,
         "x": true,
         "instagram": false
-    }
+    },
+    "notification_cooldown_hours": 14
 }
